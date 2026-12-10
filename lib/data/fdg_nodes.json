@@ -1,132 +1,132 @@
 [
   {
-    "id": "b203bc46-f147-4521-b340-c9218870ad17",
+    "id": "4467a4f1-d1dd-40de-aae6-d6df60cda979",
     "image_id": "CEX (1).png",
     "cluster": 0
   },
   {
-    "id": "e40ac6a2-3a97-4ee7-8d4b-35b6d04a28e5",
-    "image_id": "CEX (5696).png",
-    "cluster": 0
-  },
-  {
-    "id": "35ce7393-a279-47ec-96ff-90ba61d2b3ee",
-    "image_id": "CEX (5580).png",
-    "cluster": 0
-  },
-  {
-    "id": "96b09a40-c634-4c74-b601-c955371b7fc9",
-    "image_id": "CEX (6476).png",
-    "cluster": 0
-  },
-  {
-    "id": "1ff70549-d4bd-45eb-965e-64fa83ad62f0",
+    "id": "e9f0753f-14a0-4cc5-9bad-2c2f3d6e3e3e",
     "image_id": "CEX (2).png",
     "cluster": 0
   },
   {
-    "id": "3a8c01d1-62b8-4204-b9f8-062aca82e842",
+    "id": "4bd26de5-7f15-4a2e-8aed-2e4884597378",
     "image_id": "CEX (3).png",
     "cluster": 0
   },
   {
-    "id": "a623f8ee-b0d2-4767-9a14-f3323be71568",
-    "image_id": "CEX (5725).png",
-    "cluster": 0
-  },
-  {
-    "id": "8747715c-92b9-42ba-a887-b820e7193962",
-    "image_id": "CEX (6819).png",
-    "cluster": 0
-  },
-  {
-    "id": "7b4148c1-a240-4dd8-97bb-c2baa48bfd52",
-    "image_id": "PG (565).png",
-    "cluster": 1
-  },
-  {
-    "id": "9de75657-79d3-4627-8544-bab73eb01942",
-    "image_id": "PG (566).png",
-    "cluster": 1
-  },
-  {
-    "id": "18b80db7-d673-4a6e-95f3-31d8cdcd6492",
-    "image_id": "PG (567).png",
-    "cluster": 1
-  },
-  {
-    "id": "31308091-9a28-4964-9bd7-143acb2c96e2",
-    "image_id": "PG (5312).png",
-    "cluster": 2
-  },
-  {
-    "id": "a16e4bcf-7388-4d3e-8a71-30b8562bf6ef",
-    "image_id": "PG (5308).png",
-    "cluster": 2
-  },
-  {
-    "id": "784709a3-373f-49e4-a0e4-201d6a135bf1",
-    "image_id": "PG (591).png",
-    "cluster": 3
-  },
-  {
-    "id": "2a240b9d-34dd-44ce-a4ec-0372d5385e8f",
-    "image_id": "PG (593).png",
-    "cluster": 3
-  },
-  {
-    "id": "118a61c1-e072-4c98-8abd-dd83503d6c36",
-    "image_id": "PG (589).png",
-    "cluster": 3
-  },
-  {
-    "id": "48966444-4948-4c52-a04f-3c52c940c5c3",
-    "image_id": "PG (594).png",
-    "cluster": 3
-  },
-  {
-    "id": "e8299519-d73d-4ba1-81a9-121674327aa1",
-    "image_id": "PG (592).png",
-    "cluster": 3
-  },
-  {
-    "id": "09abbc3b-eec3-432c-b182-326b0ea0849f",
-    "image_id": "PG (5310).png",
-    "cluster": 2
-  },
-  {
-    "id": "76abd8d3-d3d6-47ef-9456-d147da17f1f4",
-    "image_id": "PG (5309).png",
-    "cluster": 2
-  },
-  {
-    "id": "b24ad4ce-8f56-4179-9708-db59f4113af0",
-    "image_id": "PG (5311).png",
-    "cluster": 2
-  },
-  {
-    "id": "d2164568-9018-4eec-a7ab-50936a7ec6e8",
-    "image_id": "PG (5946).png",
-    "cluster": 1
-  },
-  {
-    "id": "17993f3b-2341-4170-ba11-ea28586a8ad2",
-    "image_id": "PG (5947).png",
-    "cluster": 1
-  },
-  {
-    "id": "0581e686-9949-47d8-b412-7782f87bb97a",
-    "image_id": "PG (5950).png",
-    "cluster": 1
-  },
-  {
-    "id": "17b12bb6-1bf5-4583-9cf0-2c56b701a9a6",
+    "id": "dfd5d2c8-a25c-4027-8e45-ebe61fd8658e",
     "image_id": "CEX (5379).png",
     "cluster": 0
   },
   {
-    "id": "5be21d2f-b2a5-47a3-9a9c-3ec8ecc7ae4e",
+    "id": "597ee78d-45d8-412d-9ead-e41c3b00649c",
     "image_id": "CEX (5471).png",
     "cluster": 0
+  },
+  {
+    "id": "8d5b82ce-5f4c-4269-9c3f-2774825e3f27",
+    "image_id": "CEX (5580).png",
+    "cluster": 0
+  },
+  {
+    "id": "c7f9c195-75cb-4508-86cf-b1279e33adbc",
+    "image_id": "CEX (5696).png",
+    "cluster": 0
+  },
+  {
+    "id": "e2affd06-a834-4eba-942b-d41d8282fef0",
+    "image_id": "CEX (5725).png",
+    "cluster": 0
+  },
+  {
+    "id": "64ab18b2-20e3-4d09-8bbe-4402fde82445",
+    "image_id": "CEX (6476).png",
+    "cluster": 0
+  },
+  {
+    "id": "5b8fd572-50ec-4381-8ad3-22dd9c0cbef9",
+    "image_id": "CEX (6819).png",
+    "cluster": 0
+  },
+  {
+    "id": "17426c3b-14d3-4726-b069-9f402940081f",
+    "image_id": "PG (5308).png",
+    "cluster": 2
+  },
+  {
+    "id": "be4cee9a-bebb-4948-a401-1817a9ff7fad",
+    "image_id": "PG (5309).png",
+    "cluster": 2
+  },
+  {
+    "id": "e4080586-5415-4c9d-b334-b9ce09124e43",
+    "image_id": "PG (5310).png",
+    "cluster": 2
+  },
+  {
+    "id": "36e19a4c-b664-49dc-9ebd-cc0c65aae712",
+    "image_id": "PG (5311).png",
+    "cluster": 2
+  },
+  {
+    "id": "3e818a83-3db3-4b56-ae18-ec7d91174e93",
+    "image_id": "PG (5312).png",
+    "cluster": 2
+  },
+  {
+    "id": "20a1efef-2f70-46d2-a0a5-53aa5948d1d5",
+    "image_id": "PG (565).png",
+    "cluster": 1
+  },
+  {
+    "id": "aa0a0e9d-582b-46bd-ae4a-1dc25908c50c",
+    "image_id": "PG (566).png",
+    "cluster": 1
+  },
+  {
+    "id": "8b91792c-5481-41e5-adfb-c537804f72cd",
+    "image_id": "PG (567).png",
+    "cluster": 1
+  },
+  {
+    "id": "54fac735-56e6-445d-b123-2079225e49cd",
+    "image_id": "PG (589).png",
+    "cluster": 3
+  },
+  {
+    "id": "cc09520c-9347-40d9-bbf5-6fbd83c1d08e",
+    "image_id": "PG (591).png",
+    "cluster": 3
+  },
+  {
+    "id": "57cc0a19-57ab-4497-afd8-63312fda4f62",
+    "image_id": "PG (592).png",
+    "cluster": 3
+  },
+  {
+    "id": "6e2ff29d-e2b4-4f36-a9aa-79e4507e7ddf",
+    "image_id": "PG (593).png",
+    "cluster": 3
+  },
+  {
+    "id": "2173aa01-1613-4fbf-8b55-1ed478b2512e",
+    "image_id": "PG (594).png",
+    "cluster": 3
+  },
+  {
+    "id": "32d3e6d2-7b2e-4497-bb9c-f59f55ce928b",
+    "image_id": "PG (5946).png",
+    "cluster": 1
+  },
+  {
+    "id": "874fdd8b-e898-4d5d-b0fa-e3ef04bd19cd",
+    "image_id": "PG (5947).png",
+    "cluster": 1
+  },
+  {
+    "id": "888dc451-0ad3-4b4f-a054-900cb9ccb895",
+    "image_id": "PG (5950).png",
+    "cluster": 1
   }
 ]

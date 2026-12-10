@@ -23,10 +23,10 @@ export const CLUSTER_HEX  = [
 
 // ************************************************
 export function mergeGraphData( prevNodes: Map<string, GraphNode>, prevEdges: GraphLink[],
-                                center: { id: string; image_id?: string; kmeans_pca_cluster?: number; },
+                                center: { id: string; image_id?: string; kmeans_group?: number; },
                                 neighbors: Array<{ id: string;
                                                    image_id?: string;
-                                                   kmeans_pca_cluster?: number;
+                                                   kmeans_group?: number;
                                                    distance?: number;
   }>
 ) {
@@ -50,10 +50,10 @@ export function mergeGraphData( prevNodes: Map<string, GraphNode>, prevEdges: Gr
   centerNode.isSelectedFilename = true;
   centerNode.image_id = center.image_id;
 
-  if (center.kmeans_pca_cluster !== undefined && center.kmeans_pca_cluster !== null) {
-    centerNode.cluster = center.kmeans_pca_cluster;
+  if (center.kmeans_group !== undefined && center.kmeans_group !== null) {
+    centerNode.cluster = center.kmeans_group;
   }
-  console.log( "Inside graphUtilities, center test", center.id, center.kmeans_pca_cluster );
+  console.log( "Inside graphUtilities, center test", center.id, center.kmeans_group );
 
   for (const n of neighbors) {
     // Add neighbor node
@@ -61,7 +61,7 @@ export function mergeGraphData( prevNodes: Map<string, GraphNode>, prevEdges: Gr
       newNodes.set(n.id, {
         id: n.id,
         image_id: n.image_id,
-        cluster: n.kmeans_pca_cluster,
+        cluster: n.kmeans_group,
       });
     }
 

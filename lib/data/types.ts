@@ -11,13 +11,13 @@ export type DataSourceKind = "weaviate" | "json";
 export type NeighborCenter = {
   id: string;
   image_id: string;
-  kmeans_pca_cluster?: number;
+  kmeans_group?: number;
 };
 
 export type NeighborRecord = {
   id: string;
   image_id: string;
-  kmeans_pca_cluster?: number;
+  kmeans_group?: number;
   distance?: number;
 };
 
@@ -27,10 +27,10 @@ export interface ImageDatabaseObject {
   class_label: string;    // the model's image classification; e.g., CEX or PG
   confidence: number;     // percent of the model's confidence in the classification.
   image_entropy: number;  // image entropy number.
-  image_header: string;   // timestamp int the image file's header.
-  kmeans_pca_x: number | null; //  PCA 2D x position in the K-means PCA graph
-  kmeans_pca_y: number | null; //  PCA 2D y position in the K-means PCA graph
-  kmeans_pca_cluster: number;  //  K-means group number.
+  png_timestamp: string;  // timestamp int the image file's header.
+  pca_x: number | null;   //  PCA 2D x position in the K-means PCA graph
+  pca_y: number | null;   //  PCA 2D y position in the K-means PCA graph
+  kmeans_group: number;   //  K-means group number.
 }
 
 export interface DbStatus {

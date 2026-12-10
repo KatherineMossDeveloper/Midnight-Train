@@ -35,9 +35,10 @@ export async function getImageObjectsFromWeaviate(
       class_label
       confidence
       image_entropy
-      kmeans_pca_x
-      kmeans_pca_y
-      kmeans_pca_cluster
+      png_timestamp
+      pca_x
+      pca_y
+      kmeans_group
       _additional { id }
     `)
     .withSort([{"path": ["image_id"], "order": "asc"}])
@@ -52,9 +53,10 @@ export async function getImageObjectsFromWeaviate(
     class_label: r.class_label,
     confidence: r.confidence,
     image_entropy: r.image_entropy,
-    kmeans_pca_x: r.kmeans_pca_x,
-    kmeans_pca_y: r.kmeans_pca_y,
-    kmeans_pca_cluster: r.kmeans_pca_cluster,
+    png_timestamp: r.png_timestamp,
+    pca_x: r.pca_x,
+    pca_y: r.pca_y,
+    kmeans_group: r.kmeans_group,
   }));
 
   let weaviateVersion: string | undefined;
@@ -72,19 +74,19 @@ export async function getImageObjectsFromWeaviate(
 export interface NeighborCenter {
   id: string;
   image_id: string;
-  kmeans_pca_cluster?: number;
+  kmeans_group?: number;
 }
 
 export interface NeighborRecord {
   id: string;
   image_id: string;
-  kmeans_pca_cluster?: number;
+  kmeans_group?: number;
   distance: number;
   class_label?: string;
   confidence?: number;
   image_entropy?: number;
-  kmeans_pca_x?: number;
-  kmeans_pca_y?: number;
+  pca_x?: number;
+  pca_y?: number;
 }
 export interface GetNeighborsResult {
   center: NeighborCenter;
@@ -136,9 +138,9 @@ export async function getNeighborsFromWeaviate( id: string, imageId: string,  k 
       class_label
       confidence
       image_entropy
-      kmeans_pca_x
-      kmeans_pca_y
-      kmeans_pca_cluster
+      pca_x
+      pca_y
+      kmeans_group
       _additional { id distance }
     `)
     .withNearObject({ id: centerUuid })
@@ -160,9 +162,9 @@ export async function getNeighborsFromWeaviate( id: string, imageId: string,  k 
       class_label: r.class_label,
       confidence: r.confidence,
       image_entropy: r.image_entropy,
-      kmeans_pca_x: r.kmeans_pca_x,
-      kmeans_pca_y: r.kmeans_pca_y,
-      kmeans_pca_cluster: r.kmeans_pca_cluster,
+      pca_x: r.pca_x,
+      pca_y: r.pca_y,
+      kmeans_group: r.kmeans_group,
       distance: r._additional?.distance,
     }));
 
@@ -170,7 +172,7 @@ export async function getNeighborsFromWeaviate( id: string, imageId: string,  k 
     center: {
       id: centerUuid,
       image_id: centerRow?.image_id ?? imageId,
-      kmeans_pca_cluster: centerRow?.kmeans_pca_cluster,
+      kmeans_group: centerRow?.kmeans_group,
     },
     neighbors,
     source: "weaviate",

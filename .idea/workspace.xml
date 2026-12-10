@@ -6,10 +6,18 @@
   <component name="ChangeListManager">
     <list default="true" id="bd1584ab-e917-4af0-8e13-a33a80aa0ddc" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/components/DataExplorerClient.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/components/DataExplorerClient.tsx" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/components/ImageGallery.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/components/ImageGallery.tsx" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/components/WeaviateStatus.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/components/WeaviateStatus.tsx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/lib/api/crystalsClient.ts" beforeDir="false" afterPath="$PROJECT_DIR$/lib/api/crystalsClient.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/data/crystals.json" beforeDir="false" afterPath="$PROJECT_DIR$/lib/data/crystals.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/data/fdg_links.json" beforeDir="false" afterPath="$PROJECT_DIR$/lib/data/fdg_links.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/data/fdg_nodes.json" beforeDir="false" afterPath="$PROJECT_DIR$/lib/data/fdg_nodes.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/data/jsonQueries.ts" beforeDir="false" afterPath="$PROJECT_DIR$/lib/data/jsonQueries.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/data/types.ts" beforeDir="false" afterPath="$PROJECT_DIR$/lib/data/types.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/data/weaviateQueries.ts" beforeDir="false" afterPath="$PROJECT_DIR$/lib/data/weaviateQueries.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/dataMapper.ts" beforeDir="false" afterPath="$PROJECT_DIR$/lib/dataMapper.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/graphUtilities.ts" beforeDir="false" afterPath="$PROJECT_DIR$/lib/graphUtilities.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/types/ImageDatabaseObject.ts" beforeDir="false" afterPath="$PROJECT_DIR$/types/ImageDatabaseObject.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/types/ImageFileDetails.ts" beforeDir="false" afterPath="$PROJECT_DIR$/types/ImageFileDetails.ts" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -30,22 +38,22 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/Users/mossr/Desktop/MidnightTrain/MidnightTrainApp/components&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;com.jetbrains.python.configuration.PythonContentEntriesConfigurable&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "RunOnceActivity.OpenProjectViewOnStart": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "git-widget-placeholder": "main",
+    "last_opened_file_path": "C:/Users/mossr/Desktop/MidnightTrain/MidnightTrainApp/lib/data",
+    "settings.editor.selected.configurable": "com.jetbrains.python.configuration.PythonContentEntriesConfigurable"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\mossr\Desktop\MidnightTrain\MidnightTrainApp\lib\data" />
+      <recent name="C:\Users\mossr\Desktop\MidnightTrain\MidnightTrainApp\public\images_CAM\CEX" />
+      <recent name="C:\Users\mossr\Desktop\MidnightTrain\MidnightTrainApp\public\images_testing" />
       <recent name="C:\Users\mossr\Desktop\MidnightTrain\MidnightTrainApp\components" />
       <recent name="C:\Users\mossr\Desktop\MidnightTrain\MidnightTrainApp\public" />
-      <recent name="C:\Users\mossr\Desktop\MidnightTrain\MidnightTrainApp\app\api\weaviate\nearest" />
-      <recent name="C:\Users\mossr\Desktop\MidnightTrain\MidnightTrainApp\lib\data" />
-      <recent name="C:\Users\mossr\Desktop\MidnightTrain\MidnightTrainApp" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
       <recent name="C:\Users\mossr\Desktop\MidnightTrain\MidnightTrainApp\lib\weaviate" />

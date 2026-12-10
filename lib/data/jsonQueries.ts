@@ -50,7 +50,7 @@ export async function getNeighborsFromJson( id: string, imageId: string, k = 5
 
     const centerNode = nodes.find((n) => n.image_id === imageId);
 
-    // NeighborCenter type...   id: string;  image_id?: string;  kmeans_pca_cluster?: number;
+    // NeighborCenter type...   id: string;  image_id?: string;  kmeans_group?: number;
     if (!centerNode) {
       return {
         center: {
@@ -87,7 +87,7 @@ export async function getNeighborsFromJson( id: string, imageId: string, k = 5
       const candidate: NeighborRecord = {
         id: neighborNode.id,
         image_id: neighborNode.image_id,
-        kmeans_pca_cluster: neighborNode.cluster,
+        kmeans_group: neighborNode.cluster,
         distance: link.distance,
       };
 
@@ -109,7 +109,7 @@ export async function getNeighborsFromJson( id: string, imageId: string, k = 5
       center: {
         id: centerNode.id,
         image_id: centerNode.image_id,
-        kmeans_pca_cluster: centerNode.cluster,
+        kmeans_group: centerNode.cluster,
       },
       neighbors,
       source: "json",

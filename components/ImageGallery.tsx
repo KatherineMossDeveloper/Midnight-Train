@@ -33,7 +33,7 @@ export type ImageGalleryPoint = {
   confidence: number;
   image_entropy: number;
   image_header: string;
-  kmeans_pca_cluster: number;
+  kmeans_group: number;
   //src: `/images_testing/${encodeURIComponent(image_id)}`;
   //alt: image_id;
 };
@@ -55,7 +55,7 @@ export default function ImageGallery({ imageGalleryData, onHandleAddNeighbors, k
   const selectedMeta = selectedFilename ?
                        imageGalleryData.find(image => image.image_id === selectedFilename) : null;
 
-  const clusterIndex = Number(selectedMeta?.kmeans_pca_cluster);
+  const clusterIndex = Number(selectedMeta?.kmeans_group);
   const colorHex = CLUSTER_HEX[clusterIndex] ?? WHITE_HEX;
 
   const { log } = useLog();
@@ -130,7 +130,7 @@ export default function ImageGallery({ imageGalleryData, onHandleAddNeighbors, k
             <div className="ml-3">image file: {selectedMeta.image_id}</div>
             <div className="ml-3">classification: {selectedMeta.class_label}</div>
             <div className="ml-3">confidence: {selectedMeta.confidence.toFixed(1)} %</div>
-            <div className="ml-3">K-means no.: {selectedMeta.kmeans_pca_cluster}</div>
+            <div className="ml-3">K-means no.: {selectedMeta.kmeans_group}</div>
             <div className="ml-3">Shannon entropy: {selectedMeta.image_entropy.toFixed(2)}</div>
             <div className="ml-3">timestamp: {selectedMeta.image_header}</div>
           </div>
@@ -144,7 +144,7 @@ export default function ImageGallery({ imageGalleryData, onHandleAddNeighbors, k
 
          {/* Loop through the image data, create buttons with it, put K-means group circles on them. */}
          {imageGalleryData.map((image, index) => {
-            const clusterIndex = Number(image.kmeans_pca_cluster);
+            const clusterIndex = Number(image.kmeans_group);
             const colorHex = CLUSTER_HEX[clusterIndex] ?? WHITE_HEX;
 
             return (

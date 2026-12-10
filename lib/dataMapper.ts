@@ -22,17 +22,17 @@ export function toGalleryData( crystals: ImageDatabaseObject[]): ImageGalleryPoi
     class_label: c.class_label,
     confidence: c.confidence,
     image_entropy: c.image_entropy,
-    image_header: c.image_header,
-    kmeans_pca_cluster: c.kmeans_pca_cluster,
+    image_header: c.png_timestamp,
+    kmeans_group: c.kmeans_group,
   }));
 }
 
 // ************************************************
 export function toKmeansData(crystals: ImageDatabaseObject[]): PCAKmeansPoint[] {
   return crystals.map((c) => ({
-      x: c.kmeans_pca_x as number,
-      y: c.kmeans_pca_y as number,
-      cluster: c.kmeans_pca_cluster as number,
+      x: c.pca_x as number,
+      y: c.pca_y as number,
+      cluster: c.kmeans_group as number,
       image_id: c.image_id,
     }));
 }
@@ -41,7 +41,7 @@ export function toKmeansData(crystals: ImageDatabaseObject[]): PCAKmeansPoint[] 
 export function toEntropyData(crystals: ImageDatabaseObject[]): EntropyPoint[] {
   return crystals.map((c) => ({
       entropy: c.image_entropy as number,
-      cluster: c.kmeans_pca_cluster as number,
+      cluster: c.kmeans_group as number,
       image_id: c.image_id as string
     }));
 }
@@ -49,9 +49,9 @@ export function toEntropyData(crystals: ImageDatabaseObject[]): EntropyPoint[] {
 // ************************************************
 export function toParallelCoordinatesData(crystals: ImageDatabaseObject[]): ParallelCoordinatesPoint[] {
   return crystals.map((c) => ({
-      cluster: c.kmeans_pca_cluster as number,
-      pca_y: c.kmeans_pca_y as number,
-      pca_x: c.kmeans_pca_x as number,
+      cluster: c.kmeans_group as number,
+      pca_y: c.pca_y as number,
+      pca_x: c.pca_x as number,
       entropy: c.image_entropy as number,
       confidence: c.confidence as number,
       image_id: c.image_id as string
