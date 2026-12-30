@@ -5,9 +5,9 @@
     "confidence": 0.0,
     "image_entropy": 5.897362,
     "png_timestamp": "2021-03-12 23:54:39",
-    "id": "4467a4f1-d1dd-40de-aae6-d6df60cda979",
-    "pca_x": -10.105693,
-    "pca_y": -13.34402,
+    "id": "67b2772e-03fc-4da4-936c-765c5b47ebf4",
+    "pca_x": -10.105697,
+    "pca_y": -13.344021,
     "kmeans_group": 0
   },
   {
@@ -16,9 +16,9 @@
     "confidence": 0.0,
     "image_entropy": 7.603424,
     "png_timestamp": "2021-03-12 23:54:39",
-    "id": "e9f0753f-14a0-4cc5-9bad-2c2f3d6e3e3e",
-    "pca_x": -8.461267,
-    "pca_y": -11.549761,
+    "id": "5472415d-384a-44ce-af5e-a1732c085caf",
+    "pca_x": -8.461277,
+    "pca_y": -11.549762,
     "kmeans_group": 0
   },
   {
@@ -27,9 +27,9 @@
     "confidence": 0.002008,
     "image_entropy": 6.619406,
     "png_timestamp": "2021-03-12 23:54:39",
-    "id": "4bd26de5-7f15-4a2e-8aed-2e4884597378",
-    "pca_x": -3.097443,
-    "pca_y": -8.687003,
+    "id": "d67cb8bc-203b-4ca2-ab2b-386d2346f475",
+    "pca_x": -3.097447,
+    "pca_y": -8.687,
     "kmeans_group": 0
   },
   {
@@ -38,9 +38,9 @@
     "confidence": 0.0,
     "image_entropy": 5.920721,
     "png_timestamp": "2021-03-12 23:54:52",
-    "id": "dfd5d2c8-a25c-4027-8e45-ebe61fd8658e",
-    "pca_x": -9.431604,
-    "pca_y": -11.161434,
+    "id": "6c6bc03a-6090-4683-875c-3628459eb7dd",
+    "pca_x": -9.431607,
+    "pca_y": -11.16143,
     "kmeans_group": 0
   },
   {
@@ -49,9 +49,9 @@
     "confidence": 0.0,
     "image_entropy": 6.022789,
     "png_timestamp": "2021-03-12 23:54:53",
-    "id": "597ee78d-45d8-412d-9ead-e41c3b00649c",
-    "pca_x": -8.895033,
-    "pca_y": -11.451364,
+    "id": "ab85b577-891d-459b-b8b1-35874ee3395f",
+    "pca_x": -8.895039,
+    "pca_y": -11.451363,
     "kmeans_group": 0
   },
   {
@@ -60,9 +60,9 @@
     "confidence": 0.0,
     "image_entropy": 6.722843,
     "png_timestamp": "2021-03-12 23:54:54",
-    "id": "8d5b82ce-5f4c-4269-9c3f-2774825e3f27",
-    "pca_x": -10.044919,
-    "pca_y": -14.036826,
+    "id": "450421e9-296d-44dc-97a7-a89ca2cb10d7",
+    "pca_x": -10.044926,
+    "pca_y": -14.036825,
     "kmeans_group": 0
   },
   {
@@ -71,9 +71,9 @@
     "confidence": 0.0,
     "image_entropy": 6.293378,
     "png_timestamp": "2021-03-12 23:54:54",
-    "id": "c7f9c195-75cb-4508-86cf-b1279e33adbc",
-    "pca_x": -10.014641,
-    "pca_y": -12.964014,
+    "id": "0ae16f64-1773-4df3-ad3a-14f7194ab2b6",
+    "pca_x": -10.014647,
+    "pca_y": -12.964011,
     "kmeans_group": 0
   },
   {
@@ -82,9 +82,9 @@
     "confidence": 0.0,
     "image_entropy": 6.519567,
     "png_timestamp": "2021-03-12 23:54:54",
-    "id": "e2affd06-a834-4eba-942b-d41d8282fef0",
-    "pca_x": -6.201084,
-    "pca_y": -8.646326,
+    "id": "5dfad967-a323-4366-bd7c-e2bc62f897bf",
+    "pca_x": -6.20109,
+    "pca_y": -8.646324,
     "kmeans_group": 0
   },
   {
@@ -93,9 +93,9 @@
     "confidence": 0.0,
     "image_entropy": 6.73243,
     "png_timestamp": "2021-03-12 23:54:55",
-    "id": "64ab18b2-20e3-4d09-8bbe-4402fde82445",
-    "pca_x": -6.137986,
-    "pca_y": -9.842217,
+    "id": "59cb95dd-4441-4f9e-9791-6a852a662e0d",
+    "pca_x": -6.137992,
+    "pca_y": -9.842218,
     "kmeans_group": 0
   },
   {
@@ -104,9 +104,9 @@
     "confidence": 0.0,
     "image_entropy": 6.067391,
     "png_timestamp": "2021-03-12 23:54:57",
-    "id": "5b8fd572-50ec-4381-8ad3-22dd9c0cbef9",
-    "pca_x": -9.586384,
-    "pca_y": -11.505728,
+    "id": "d87243f9-5327-41e9-9160-a10ab168b4d2",
+    "pca_x": -9.58639,
+    "pca_y": -11.505726,
     "kmeans_group": 0
   },
   {
@@ -115,9 +115,9 @@
     "confidence": 1.0,
     "image_entropy": 6.960824,
     "png_timestamp": "2021-03-12 23:50:53",
-    "id": "17426c3b-14d3-4726-b069-9f402940081f",
-    "pca_x": 24.336285,
-    "pca_y": 3.943599,
+    "id": "4f4c92c7-ab7d-492a-b535-217306f74932",
+    "pca_x": 24.336288,
+    "pca_y": 3.943608,
     "kmeans_group": 2
   },
   {
@@ -126,9 +126,9 @@
     "confidence": 1.0,
     "image_entropy": 6.960824,
     "png_timestamp": "2021-03-12 23:50:53",
-    "id": "be4cee9a-bebb-4948-a401-1817a9ff7fad",
-    "pca_x": 33.313213,
-    "pca_y": 5.527714,
+    "id": "c07854d9-facc-41fe-aa55-c3f45ac8e629",
+    "pca_x": 33.313225,
+    "pca_y": 5.527683,
     "kmeans_group": 2
   },
   {
@@ -137,9 +137,9 @@
     "confidence": 1.0,
     "image_entropy": 6.960824,
     "png_timestamp": "2021-03-12 23:50:53",
-    "id": "e4080586-5415-4c9d-b334-b9ce09124e43",
-    "pca_x": 20.753403,
-    "pca_y": 2.18312,
+    "id": "4bd0c3e0-caab-4d32-a2cd-b1371f31e30f",
+    "pca_x": 20.753407,
+    "pca_y": 2.183127,
     "kmeans_group": 2
   },
   {
@@ -148,9 +148,9 @@
     "confidence": 1.0,
     "image_entropy": 6.960824,
     "png_timestamp": "2021-03-12 23:50:53",
-    "id": "36e19a4c-b664-49dc-9ebd-cc0c65aae712",
+    "id": "ee4f8a69-bef0-4e64-9a61-a91e906c3ffe",
     "pca_x": 32.906605,
-    "pca_y": 5.111382,
+    "pca_y": 5.111352,
     "kmeans_group": 2
   },
   {
@@ -159,9 +159,9 @@
     "confidence": 1.0,
     "image_entropy": 6.960824,
     "png_timestamp": "2021-03-12 23:50:53",
-    "id": "3e818a83-3db3-4b56-ae18-ec7d91174e93",
+    "id": "c1d8d411-af63-433d-aea9-653c48881066",
     "pca_x": 19.889174,
-    "pca_y": 2.174818,
+    "pca_y": 2.174823,
     "kmeans_group": 2
   },
   {
@@ -170,9 +170,9 @@
     "confidence": 1.0,
     "image_entropy": 7.307148,
     "png_timestamp": "2021-02-04 18:26:49",
-    "id": "20a1efef-2f70-46d2-a0a5-53aa5948d1d5",
-    "pca_x": 6.794585,
-    "pca_y": 0.793855,
+    "id": "5505d8ab-4f1f-4088-8f9a-12810df8eb52",
+    "pca_x": 6.794586,
+    "pca_y": 0.793864,
     "kmeans_group": 1
   },
   {
@@ -181,9 +181,9 @@
     "confidence": 1.0,
     "image_entropy": 7.307148,
     "png_timestamp": "2021-02-04 18:26:49",
-    "id": "aa0a0e9d-582b-46bd-ae4a-1dc25908c50c",
-    "pca_x": 5.343809,
-    "pca_y": 1.195965,
+    "id": "c5f6ad9b-92b6-4d0a-b33b-a46ee40e3f43",
+    "pca_x": 5.343811,
+    "pca_y": 1.195976,
     "kmeans_group": 1
   },
   {
@@ -192,9 +192,9 @@
     "confidence": 1.0,
     "image_entropy": 7.307148,
     "png_timestamp": "2021-02-04 18:26:49",
-    "id": "8b91792c-5481-41e5-adfb-c537804f72cd",
-    "pca_x": 9.370824,
-    "pca_y": 0.555744,
+    "id": "51c9ba6c-4baf-4a58-aa3d-6755b1b5b94f",
+    "pca_x": 9.370825,
+    "pca_y": 0.555747,
     "kmeans_group": 1
   },
   {
@@ -203,8 +203,8 @@
     "confidence": 0.999692,
     "image_entropy": 7.549491,
     "png_timestamp": "2021-02-04 18:17:16",
-    "id": "54fac735-56e6-445d-b123-2079225e49cd",
-    "pca_x": -14.394284,
+    "id": "3662fc37-be8b-4390-91dd-46fc4413da57",
+    "pca_x": -14.394276,
     "pca_y": 18.607405,
     "kmeans_group": 3
   },
@@ -214,9 +214,9 @@
     "confidence": 0.999997,
     "image_entropy": 7.549491,
     "png_timestamp": "2021-02-04 18:26:55",
-    "id": "cc09520c-9347-40d9-bbf5-6fbd83c1d08e",
-    "pca_x": -14.298802,
-    "pca_y": 21.906092,
+    "id": "8d597f41-2492-4e35-9458-379e1be30e1a",
+    "pca_x": -14.298791,
+    "pca_y": 21.906097,
     "kmeans_group": 3
   },
   {
@@ -225,9 +225,9 @@
     "confidence": 0.999711,
     "image_entropy": 7.549491,
     "png_timestamp": "2021-02-04 18:26:55",
-    "id": "57cc0a19-57ab-4497-afd8-63312fda4f62",
-    "pca_x": -14.574817,
-    "pca_y": 16.990261,
+    "id": "2af4ac63-9af8-4ba8-a080-68524de116f1",
+    "pca_x": -14.574813,
+    "pca_y": 16.990259,
     "kmeans_group": 3
   },
   {
@@ -236,9 +236,9 @@
     "confidence": 0.99989,
     "image_entropy": 7.549491,
     "png_timestamp": "2021-02-04 18:26:55",
-    "id": "6e2ff29d-e2b4-4f36-a9aa-79e4507e7ddf",
-    "pca_x": -13.406798,
-    "pca_y": 18.069784,
+    "id": "22777bac-82b4-43ba-aed7-de0f6c713190",
+    "pca_x": -13.406791,
+    "pca_y": 18.069786,
     "kmeans_group": 3
   },
   {
@@ -247,8 +247,8 @@
     "confidence": 0.999987,
     "image_entropy": 7.549491,
     "png_timestamp": "2021-02-04 18:26:55",
-    "id": "2173aa01-1613-4fbf-8b55-1ed478b2512e",
-    "pca_x": -17.277246,
+    "id": "c4147e3f-592b-4140-a6af-e3f8475e4a55",
+    "pca_x": -17.277239,
     "pca_y": 25.291708,
     "kmeans_group": 3
   },
@@ -258,9 +258,9 @@
     "confidence": 0.769778,
     "image_entropy": 5.977219,
     "png_timestamp": "2021-03-12 23:50:56",
-    "id": "32d3e6d2-7b2e-4497-bb9c-f59f55ce928b",
-    "pca_x": -0.499432,
-    "pca_y": -4.029349,
+    "id": "0dccdf67-4790-4952-812b-2e9732f61e60",
+    "pca_x": -0.499434,
+    "pca_y": -4.029347,
     "kmeans_group": 1
   },
   {
@@ -269,9 +269,9 @@
     "confidence": 0.976412,
     "image_entropy": 5.977219,
     "png_timestamp": "2021-03-12 23:50:56",
-    "id": "874fdd8b-e898-4d5d-b0fa-e3ef04bd19cd",
-    "pca_x": 2.279602,
-    "pca_y": -2.776539,
+    "id": "8c7471a5-078b-4d87-a85d-4726be2b0fa7",
+    "pca_x": 2.279601,
+    "pca_y": -2.776537,
     "kmeans_group": 1
   },
   {
@@ -280,9 +280,9 @@
     "confidence": 0.981652,
     "image_entropy": 5.977219,
     "png_timestamp": "2021-03-12 23:50:56",
-    "id": "888dc451-0ad3-4b4f-a054-900cb9ccb895",
-    "pca_x": 1.439928,
-    "pca_y": -2.356877,
+    "id": "d7455feb-87a1-41e0-9d5e-531ea8e581bc",
+    "pca_x": 1.439927,
+    "pca_y": -2.356878,
     "kmeans_group": 1
   }
 ]

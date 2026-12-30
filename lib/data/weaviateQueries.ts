@@ -1,10 +1,12 @@
 // weaviateQueries.ts
-// pull all data or near neighbor image data from the db.
+// pull all data or nearest neighbor image data from the db.
 //
 // function getWeaviateClient
 // export async function getImageObjectsFromWeaviate
 // export async function getNeighborsFromWeaviate
-//
+// export interface NeighborCenter
+// export interface GetNeighborsResult
+// export interface GetNeighborsResult
 
 import "server-only";
 import weaviate from "weaviate-ts-client";
@@ -22,9 +24,9 @@ function getWeaviateClient() {
 }
 
 // ************************************************
-export async function getImageObjectsFromWeaviate(
-  limit = 100
+export async function getImageObjectsFromWeaviate(limit = 100
 ): Promise<{ items: ImageDatabaseObject[]; weaviateVersion?: string }> {
+
   const client = getWeaviateClient();
 
   const result = await client.graphql

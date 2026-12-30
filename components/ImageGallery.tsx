@@ -40,13 +40,11 @@ export type ImageGalleryPoint = {
 
 type ImageGalleryProps = {
   imageGalleryData: ImageGalleryPoint[];
-  onHandleAddNeighbors: (selectedId: string, selectedFile: string, k_limit: number) => void;
-  k_limit: number;
 };
 
 
 // ************************************************
-export default function ImageGallery({ imageGalleryData, onHandleAddNeighbors, k_limit}: ImageGalleryProps) {
+export default function ImageGallery({ imageGalleryData}: ImageGalleryProps) {
 
   // listen for changes to the currently selected file name.
   const { selectedFilename, setSelectedFilename } = useSelection();
@@ -83,20 +81,6 @@ export default function ImageGallery({ imageGalleryData, onHandleAddNeighbors, k
     };
   }, [selectedFilename]);
 
-  useEffect(() => {
-    if (!selectedFilename || !selectedMeta) return;
-
-    async function fetchNeighbors() {
-      try {
-        if (!selectedFilename || !selectedMeta) return;
-        onHandleAddNeighbors(selectedMeta.id, selectedFilename, k_limit);
-        console.log("--->Inside ImageGallery, after onHandleAddNeighbors call.");
-      } catch (err) {
-        console.error("Inside ImageGallery, failed to fetch neighbors:", err);
-      }
-    }
-    fetchNeighbors();
-  }, [selectedFilename]);
 
   return (
   <div className="flex h-full min-h-0 flex-col">

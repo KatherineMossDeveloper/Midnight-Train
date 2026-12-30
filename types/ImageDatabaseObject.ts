@@ -8,7 +8,7 @@ export type ImageDatabaseObject = {
   confidence: number;     // percent of the model's confidence in the classification.
   image_entropy: number;  // image entropy number.
   png_timestamp: string;  // timestamp int the image file's header.
-  pca_x: number | null;   //  PCA 2D x position in the K-means PCA graph
-  pca_y: number | null;   //  PCA 2D y position in the K-means PCA graph
-  kmeans_group: number;   //  K-means group number.
+  pca_x: number | null;   // PCA 2D x position in the K-means PCA graph
+  pca_y: number | null;   // PCA 2D y position in the K-means PCA graph
+  kmeans_group: number;   // K-means group number.
 };

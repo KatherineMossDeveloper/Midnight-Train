@@ -11,10 +11,19 @@
 //       jsonQueries.getImageObjectsFromJson
 //          (gets data from disk directly)
 //
+// Notes on context providers.
+// This component sets up context providers.
+// The SelectionContext.SelectionProvider provides the name of the
+// currently selected image.  The LogPanel.LogProvider allows
+// components to log messages for display on the screen.
 
 import { getImageObjects } from "@/lib/data/crystalDataSource";
 import type { ImageDatabaseObject } from "@/types/ImageDatabaseObject";
 import DataExplorerClient from "@/components/DataExplorerClient";
+
+// context providers
+import { LogProvider } from "@/components/LogPanel";
+import { SelectionProvider } from "@/components/SelectionContext";
 
 // ************************************************
 export default async function Page() {
@@ -32,5 +41,11 @@ export default async function Page() {
     error = err?.message ?? "Unknown error querying image database objects.";
   }
 
-  return <DataExplorerClient crystals={image_objects} error={error}/>;
+  return (
+      <LogProvider>
+          <SelectionProvider>
+              <DataExplorerClient crystals={image_objects} error={error}/>;
+          </SelectionProvider>
+      </LogProvider>
+  );
 }

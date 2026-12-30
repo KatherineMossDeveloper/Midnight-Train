@@ -1,9 +1,13 @@
 // lib/data/types.ts
 // types used for fetching data
 //
-// export interface ImageObjectsResult     (crystalDataSource)
-// export interface ImageDatabaseObject    (Page)
-// export interface DbStatus               (WeaviateStatus)
+// export type DataSourceKind             data came from weaviate or json.
+// export type NeighborCenter             the centroid image for a kmeans group.
+// export type NeighborRecord             the data for one nearest neighbor image.
+// export type GetNeighborsResult         NeighborCenter + NeighborRecord + source
+// export interface ImageDatabaseObject   all data for one record in the db (see Page.tsx)
+// export interface DbStatus              status of Weaviate (see WeaviateStatus).
+// export interface ImageObjectsResult    ImageDatabaseObject + DbStatus (crystalDataSource)
 //
 
 export type DataSourceKind = "weaviate" | "json";
@@ -15,10 +19,17 @@ export type NeighborCenter = {
 };
 
 export type NeighborRecord = {
-  id: string;
-  image_id: string;
-  kmeans_group?: number;
-  distance?: number;
+  id: string;            // Weaviate UUID
+  image_id: string;      // the file name; e.g., CEX (1).png.
+  kmeans_group?: number; // K-means cluster (group) number
+  distance?: number;     // distance from the image in question.
+};
+
+export type GetNeighborsResult =
+{
+    center: NeighborCenter;       // The image whose neighbors we found.
+    neighbors: NeighborRecord[];  // The nearest neighbors.
+    source: string;               // The data source.
 };
 
 export interface ImageDatabaseObject {
@@ -44,9 +55,3 @@ export interface ImageObjectsResult {
   items: ImageDatabaseObject[];
   dbStatus: DbStatus;
 }
-
-export type GetNeighborsResult = {
-  center: NeighborCenter;
-  neighbors: NeighborRecord[];
-  source: string;
-};

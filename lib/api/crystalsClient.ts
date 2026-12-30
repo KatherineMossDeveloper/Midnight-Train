@@ -6,9 +6,8 @@
 // export async function getNeighborsClient
 //
 
-import type { ImageObjectsResult, GetNeighborsResult } from "@/lib/data/types";
+import type { GetNeighborsResult } from "@/lib/data/types";
 
-// ************************************************
 export async function getNeighborsClient(params: {
   id: string,
   imageId: string;
@@ -23,7 +22,6 @@ export async function getNeighborsClient(params: {
   searchParams.set("k", String(k));
 
   const url = `/api/weaviate/nearest?${searchParams.toString()}`;
-
   const res = await fetch(url, { cache: "no-store" });
 
   if (!res.ok) {

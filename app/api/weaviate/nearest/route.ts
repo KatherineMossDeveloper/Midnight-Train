@@ -7,7 +7,8 @@ import { NextResponse } from "next/server";
 import { getNeighbors } from "@/lib/data/crystalDataSource";
 
 // ************************************************
-export async function GET(request: Request) {
+export async function GET(request: Request)
+{
   const { searchParams } = new URL(request.url);
   const id = searchParams.get("id");
   const imageId = searchParams.get("image_id");

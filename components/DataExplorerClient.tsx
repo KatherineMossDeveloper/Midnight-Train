@@ -6,12 +6,6 @@
 // function handleAddNeighbors(center, neighbors, k_limit)
 // export default function DataExplorerClient
 //
-// Notes on context providers.
-// This component sets up context providers.
-// The SelectionContext.SelectionProvider provides the name of the
-// currently selected image.  The LogPanel.LogProvider allows
-// components to log messages for display on the screen.
-//
 // Notes on forwardRef components.
 // Some of the components are forwardRef because the parent needs to call
 // functions in them.  For example, if the user clicks a 'copy to clipboard'
@@ -23,10 +17,6 @@
 
 // react
 import { useEffect, useState, useRef } from "react";
-
-// context providers
-import LogPanel, { LogProvider } from "@/components/LogPanel";
-import { SelectionProvider } from "@/components/SelectionContext";
 
 // data
 import type { NeighborCenter, NeighborRecord } from "@/lib/data/types";
@@ -42,6 +32,7 @@ import type { GraphScatterEntropyFunctions } from "@/components/GraphScatterEntr
 import type { GraphParallelCoordinatesFunctions } from  "@/components/GraphParallelCoordinates";
 
 // UI components.
+import LogPanel from "@/components/LogPanel";
 import CamAccordion from "@/components/CamAccordion";
 import GraphForceDirected from "@/components/GraphForceDirected";
 import GraphHistogram from "@/components/GraphHistogram";
@@ -59,11 +50,16 @@ import Tooltip from "@/components/ui/Tooltip";
 import Button from "@/components/ui/Button";
 import Checkbox from "@/components/ui/Checkbox";
 
+import { useSelection } from "@/components/SelectionContext";
+
 
 // ************************************************
 export default function DataExplorerClient({ crystals, error }: {
                                              crystals: ImageDatabaseObject[];
                                              error: string | null; }) {
+
+  // Listen for changes to the currently selected filename.
+  const { selectedFilename } = useSelection();
 
   // hooks for copy-to-clipboard buttons.
   const fdgRef = useRef<GraphForceDirectedFunctions | null>(null);
@@ -84,22 +80,39 @@ export default function DataExplorerClient({ crystals, error }: {
   const parallelcoordinatesData: ParallelCoordinatesPoint[] = hasData ? toParallelCoordinatesData(crystals) : [];
   const camImages: string[] = hasData ? crystals.map(c => c.image_id) : [];
 
+  // Get the metadata for the selected image, if one has been selected.
+  const selectedMeta = selectedFilename ?
+                     imageFiles.find(image => image.image_id === selectedFilename) : null;
+
+  useEffect(() =>
+  {
+    async function fetchNeighbors()
+    {
+       try {
+         if (!selectedFilename || !selectedMeta) return;
+         await handleAddNeighbors(selectedMeta.image_id, selectedFilename, k_limit);
+
+    } catch (err) {
+        console.error("Inside DataExplorerClient, failed to fetch neighbors:", err);
+    }
+  }
+  fetchNeighbors();
+  }, [selectedFilename]);
+
   // clear the FDG when the 'clear FDG' button is pressed.
   function handleClearGraph() {
     setGraphNodes(new Map());
     setGraphEdges([]);
   }
+  const k_limit = 5;
 
   // add nodes and edges to the FDG by calling /lib/graphUtilities.mergeGraphData
   async function handleAddNeighbors(selectedId: string, selectedFile: string, k_limit: number ) {
 
-    const result = await getNeighborsClient({ id: selectedId,
-                                              imageId: selectedFile,
+    const result = await getNeighborsClient({ id: selectedId, imageId: selectedFile,
                                               k: k_limit});
-
     const { newNodes, newEdges } = mergeGraphData( graphNodes, graphEdges,
                                                    result.center, result.neighbors);
-
     setGraphNodes(newNodes);
     setGraphEdges(newEdges);
   }
@@ -118,10 +131,7 @@ export default function DataExplorerClient({ crystals, error }: {
 
 
   return (
-     <LogProvider>
-        <SelectionProvider>
-
-          {/* header section with title and database status. */}
+          // header section with title and database status.
           <main className="min-h-screen p-6 bg-slate-950 text-slate-100">
              <h1 className="mb-4 text-2xl pt-2 pl-3 font-semibold flex items-center gap-x-2 leading-relaxed">
                Midnight Train
@@ -145,7 +155,7 @@ export default function DataExplorerClient({ crystals, error }: {
                  </h2>
 
                  <div className="min-h-0 flex-1">
-                   <ImageGallery imageGalleryData={imageFiles} onHandleAddNeighbors={handleAddNeighbors} k_limit={5} />
+                   <ImageGallery imageGalleryData={imageFiles} />
                  </div>
               </section>
 
@@ -275,7 +285,5 @@ export default function DataExplorerClient({ crystals, error }: {
 
             </div>  {/* outermost div */}
           </main>
-        </SelectionProvider>
-     </LogProvider>
   );
 }

@@ -36,6 +36,7 @@ function StatusDot({ ok }: { ok: boolean }) {
 
 // ************************************************
 export default function WeaviateStatus() {
+
   const [dbStatus, setDbStatus] = useState<DbStatus | null>(null);
 
   useEffect(() => {
