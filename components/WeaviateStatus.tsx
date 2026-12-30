@@ -52,7 +52,7 @@ export default function WeaviateStatus() {
 
     {/* Row 0: application version */}
     <h2 className="text-lg text-slate-300 ">
-      Ver. 2.3
+      Ver. 2.4
     </h2>
 
     {/* Row 1: database status */}
